@@ -1,0 +1,97 @@
+[
+  {
+    "section": "drug_id",
+    "drug_id": "DB15656",
+    "text": "DB15656"
+  },
+  {
+    "section": "name",
+    "drug_id": "DB15656",
+    "text": "AstraZeneca COVID-19 Vaccine"
+  },
+  {
+    "section": "description",
+    "drug_id": "DB15656",
+    "text": "A two-dose inactivated vaccine used to prevent COVID-19."
+  },
+  {
+    "section": "status",
+    "drug_id": "DB15656",
+    "text": "us_approved: False; other_approved: True; patents: 0; indicated_conditions: 1"
+  },
+  {
+    "section": "clinical_trials",
+    "drug_id": "DB15656",
+    "text": "phase_0: 0; phase_1: 16; phase_2: 35; phase_3: 30; phase_4: 6"
+  },
+  {
+    "section": "summary",
+    "drug_id": "DB15656",
+    "text": "AstraZeneca COVID-19 Vaccine is a two-dose replication-deficient adenovirus vector vaccine used to prevent COVID-19 caused by SARS-CoV-2."
+  },
+  {
+    "section": "background",
+    "drug_id": "DB15656",
+    "text": "The AstraZeneca COVID-19 Vaccine (ChAdOx1 nCoV-19 or AZD1222) is one of several vaccines developed in 2020 for COVID-19 prevention. Developed at Oxford University with Advent Srl and AstraZeneca, it uses a replication-deficient adenovirus vector encoding the spike (S) protein of SARS-CoV-2. It has been widely distributed globally. Rare adverse events such as blood clots have been reported but benefits outweigh risks according to EMA."
+  },
+  {
+    "section": "synonyms",
+    "drug_id": "DB15656",
+    "text": ".0: AZD-1222; .1: AZD1222; .2: ChAdOx1 nCoV-19; .3: ChAdOx1-S [recombinant]; .4: Coronavirus Disease (COVID-19) vaccine ChAdOx1 nCoV-19; .5: Covishield"
+  },
+  {
+    "section": "external_ids",
+    "drug_id": "DB15656",
+    "text": ".0: AZD 1222; .1: AZD-1222; .2: AZD1222"
+  },
+  {
+    "section": "indication",
+    "drug_id": "DB15656",
+    "text": "Active immunization of individuals 18 years of age and older for the prevention of COVID-19."
+  },
+  {
+    "section": "pharmacodynamics",
+    "drug_id": "DB15656",
+    "text": "Two intramuscular doses 4–12 weeks apart. Estimated efficacy ~67% against all cases, 100% against severe disease. Longer intervals (≥12 weeks) may increase efficacy. Rare risks of thrombocytopenia exist."
+  },
+  {
+    "section": "mechanism_of_action",
+    "drug_id": "DB15656",
+    "text": "Replication-deficient chimpanzee adenovirus vector (ChAdOx1) encoding SARS-CoV-2 spike protein, eliciting neutralizing antibody and T-cell responses."
+  },
+  {
+    "section": "pharmacokinetics",
+    "drug_id": "DB15656",
+    "text": "absorption: Not Available; volume_of_distribution: Not Available; protein_binding: Not Available; metabolism: Not Available; elimination: Not Available; half_life: Not Available; clearance: Not Available"
+  },
+  {
+    "section": "toxicity",
+    "drug_id": "DB15656",
+    "text": "No direct data on overdosage; symptomatic treatment recommended."
+  },
+  {
+    "section": "drug_interactions",
+    "drug_id": "DB15656",
+    "text": ".0.drug: Abatacept; .0.effect: Decreased efficacy of AstraZeneca COVID-19 Vaccine; .1.drug: Adalimumab; .1.effect: Decreased efficacy; .2.drug: Aldesleukin; .2.effect: Decreased efficacy; .3.drug: Alefacept; .3.effect: Decreased efficacy; .4.drug: Alemtuzumab; .4.effect: Decreased efficacy"
+  },
+  {
+    "section": "products",
+    "drug_id": "DB15656",
+    "text": ".0.name: AstraZeneca Covid-19 Vaccine; .0.dosage_form: Injection, suspension; .0.strength: 50000000000 VP/0.5mL; .0.route: Intramuscular; .1.name: Covishield; .1.dosage_form: Solution; .1.strength: 50000000000 VP/0.5 mL; .1.route: Intramuscular; .2.name: Vaxzevria; .2.dosage_form: Solution; .2.strength: 50000000000 VP/0.5 mL; .2.route: Intramuscular"
+  },
+  {
+    "section": "categories",
+    "drug_id": "DB15656",
+    "text": ".0: Biological Products; .1: Complex Mixtures; .2: COVID-19 Vaccines; .3: Experimental Unapproved Treatments for COVID-19; .4: Nucleic Acid-Based Vaccines; .5: Vaccines; .6: Vaccines, DNA; .7: Vaccines, Synthetic; .8: Viral Vaccines"
+  },
+  {
+    "section": "identifiers",
+    "drug_id": "DB15656",
+    "text": "unii: B5S3K2V0G8; cas_number: 2420395-83-9"
+  },
+  {
+    "section": "references",
+    "drug_id": "DB15656",
+    "text": ".0: https://doi.org/10.1016/j.vaccine.2017.05.032; .1: https://doi.org/10.1016/S0140-6736(20)32661-1; .2: https://clinicaltrials.gov/ct2/show/NCT04324606; .3: https://www.ema.europa.eu/en/news/covid-19-vaccine-astrazeneca-benefits-still-outweigh-risks; .4: https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/astrazeneca.html"
+  }
+]
